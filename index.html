@@ -1,0 +1,439 @@
+<title>Kegel &amp; Core Privacy Policy</title>
+<style>
+  @import url('https://fonts.googleapis.com/css2?family=Manrope:wght@600;700;800&family=Public+Sans:wght@400;500;600;700&display=swap');
+
+  :root {
+    --bg: #FFFFFF;
+    --surface: #FFFFFF;
+    --surface-muted: #EEF3FA;
+    --ink: #1B2733;
+    --ink-muted: #5B6B7C;
+    --border: #DCE6F0;
+    --accent: #2F6FB0;
+    --accent-dark: #204F82;
+    --accent-ink: #FFFFFF;
+    --shadow: rgba(32, 79, 130, 0.08);
+  }
+
+  @media (prefers-color-scheme: dark) {
+    :root:not([data-theme="light"]) {
+      --bg: #10161D;
+      --surface: #16202B;
+      --surface-muted: #1B2733;
+      --ink: #E7EEF5;
+      --ink-muted: #93A4B5;
+      --border: #263547;
+      --accent: #6FA3D8;
+      --accent-dark: #9BC2E8;
+      --accent-ink: #0C1620;
+      --shadow: rgba(0, 0, 0, 0.4);
+    }
+  }
+
+  :root[data-theme="dark"] {
+    --bg: #10161D;
+    --surface: #16202B;
+    --surface-muted: #1B2733;
+    --ink: #E7EEF5;
+    --ink-muted: #93A4B5;
+    --border: #263547;
+    --accent: #6FA3D8;
+    --accent-dark: #9BC2E8;
+    --accent-ink: #0C1620;
+    --shadow: rgba(0, 0, 0, 0.4);
+  }
+
+  * { box-sizing: border-box; }
+
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--ink);
+    font-family: 'Public Sans', system-ui, sans-serif;
+    line-height: 1.6;
+  }
+
+  .wrap {
+    display: grid;
+    grid-template-columns: 220px minmax(0, 700px);
+    gap: 56px;
+    max-width: 980px;
+    margin: 0 auto;
+    padding: 64px 24px 120px;
+  }
+
+  @media (max-width: 860px) {
+    .wrap { grid-template-columns: 1fr; padding: 40px 20px 90px; gap: 28px; }
+    nav.toc { display: none; }
+  }
+
+  header.cover {
+    grid-column: 1 / -1;
+    margin-bottom: 8px;
+  }
+
+  .mark {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 40px;
+    height: 40px;
+    border-radius: 11px;
+    background: var(--accent);
+    margin-bottom: 20px;
+  }
+  .mark svg { display: block; }
+
+  h1 {
+    font-family: 'Manrope', system-ui, sans-serif;
+    font-weight: 800;
+    font-size: clamp(30px, 4.4vw, 42px);
+    letter-spacing: -0.015em;
+    line-height: 1.1;
+    margin: 0 0 12px;
+    text-wrap: balance;
+  }
+
+  .meta {
+    font-size: 14px;
+    color: var(--ink-muted);
+    margin: 0;
+  }
+
+  nav.toc {
+    position: sticky;
+    top: 48px;
+    align-self: start;
+    font-size: 14px;
+  }
+
+  nav.toc .toc-label {
+    font-family: 'Public Sans', sans-serif;
+    font-size: 11.5px;
+    font-weight: 700;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: var(--ink-muted);
+    margin-bottom: 12px;
+  }
+
+  nav.toc ol {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 2px;
+    counter-reset: toc;
+  }
+
+  nav.toc a {
+    counter-increment: toc;
+    display: flex;
+    gap: 8px;
+    color: var(--ink-muted);
+    text-decoration: none;
+    padding: 6px 8px;
+    border-radius: 7px;
+    font-weight: 500;
+  }
+  nav.toc a::before {
+    content: counter(toc);
+    font-variant-numeric: tabular-nums;
+    color: var(--accent);
+    font-weight: 700;
+    min-width: 1.1em;
+  }
+  nav.toc a:hover { background: var(--surface-muted); color: var(--ink); }
+
+  main { min-width: 0; }
+
+  .summary {
+    background: var(--surface-muted);
+    border: 1px solid var(--border);
+    border-radius: 14px;
+    padding: 22px 24px;
+    margin-bottom: 44px;
+  }
+
+  .summary .summary-label {
+    font-family: 'Public Sans', sans-serif;
+    font-size: 11.5px;
+    font-weight: 700;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: var(--accent-dark);
+    margin: 0 0 10px;
+  }
+
+  .summary ul {
+    margin: 0;
+    padding-left: 20px;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+  }
+  .summary li { font-size: 15px; }
+  .summary strong { font-weight: 700; }
+
+  section {
+    padding-top: 34px;
+    margin-top: 34px;
+    border-top: 1px solid var(--border);
+    scroll-margin-top: 24px;
+  }
+  section:first-of-type { border-top: none; margin-top: 0; padding-top: 0; }
+
+  .section-num {
+    font-family: 'Manrope', sans-serif;
+    font-weight: 800;
+    font-size: 13px;
+    color: var(--accent);
+    letter-spacing: 0.02em;
+    margin: 0 0 6px;
+  }
+
+  h2 {
+    font-family: 'Manrope', sans-serif;
+    font-weight: 700;
+    font-size: 22px;
+    letter-spacing: -0.01em;
+    margin: 0 0 14px;
+    text-wrap: balance;
+  }
+
+  h3 {
+    font-family: 'Manrope', sans-serif;
+    font-weight: 700;
+    font-size: 16.5px;
+    margin: 22px 0 8px;
+  }
+
+  p { margin: 0 0 14px; max-width: 66ch; }
+  p:last-child { margin-bottom: 0; }
+
+  ul.plain, ol.plain {
+    margin: 0 0 14px;
+    padding-left: 22px;
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+  }
+
+  table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 8px 0 18px;
+    font-size: 14.5px;
+  }
+  table th, table td {
+    text-align: left;
+    padding: 10px 12px;
+    border-bottom: 1px solid var(--border);
+    vertical-align: top;
+  }
+  table th {
+    font-family: 'Manrope', sans-serif;
+    font-weight: 700;
+    font-size: 12.5px;
+    letter-spacing: 0.03em;
+    text-transform: uppercase;
+    color: var(--ink-muted);
+  }
+
+  .tablewrap { overflow-x: auto; }
+
+  a { color: var(--accent-dark); }
+  a:focus-visible, button:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+
+  code {
+    font-family: ui-monospace, 'SFMono-Regular', monospace;
+    background: var(--surface-muted);
+    padding: 1px 6px;
+    border-radius: 5px;
+    font-size: 0.9em;
+  }
+
+  footer.page-end {
+    grid-column: 1 / -1;
+    margin-top: 48px;
+    padding-top: 20px;
+    border-top: 1px solid var(--border);
+    color: var(--ink-muted);
+    font-size: 13.5px;
+  }
+</style>
+
+<div class="wrap">
+
+  <header class="cover">
+    <div class="mark">
+      <svg width="20" height="20" viewBox="0 0 20 20" fill="none">
+        <circle cx="10" cy="7" r="2.4" fill="white"/>
+        <path d="M4 12.3 Q10 8.8 16 12.3 L16 13.6 Q10 10.4 4 13.6 Z" fill="white"/>
+      </svg>
+    </div>
+    <h1>Privacy Policy</h1>
+    <p class="meta">Kegel &amp; Core · Effective August 21, 2026</p>
+  </header>
+
+  <nav class="toc" aria-label="Table of contents">
+    <p class="toc-label">On this page</p>
+    <ol>
+      <li><a href="#overview">Overview</a></li>
+      <li><a href="#on-device">What stays on your device</a></li>
+      <li><a href="#leaves-device">What ever leaves your device</a></li>
+      <li><a href="#third-parties">Third parties involved</a></li>
+      <li><a href="#notifications">Reminders &amp; notifications</a></li>
+      <li><a href="#your-control">Your control over your data</a></li>
+      <li><a href="#children">Children's privacy</a></li>
+      <li><a href="#changes">Changes to this policy</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ol>
+  </nav>
+
+  <main>
+    <div class="summary">
+      <p class="summary-label">The short version</p>
+      <ul>
+        <li><strong>No account, no sign-up.</strong> The app works fully offline.</li>
+        <li><strong>Your health data never leaves your phone</strong> unless you personally tap "Export."</li>
+        <li>Subscribing to Pro is handled by Apple or Google — <strong>we never see your card details.</strong></li>
+        <li><strong>Delete everything, any time,</strong> from Settings — it's permanent and immediate.</li>
+      </ul>
+    </div>
+
+    <section id="overview">
+      <p class="section-num">01</p>
+      <h2>Overview</h2>
+      <p>
+        Kegel &amp; Core is a pelvic floor training app. This policy explains what information the app works with,
+        where it's stored, and the handful of situations where anything ever reaches a server we don't control.
+        We wrote it to actually be read, not just filed — if anything below is unclear, see
+        <a href="#contact">Contact</a> at the bottom.
+      </p>
+    </section>
+
+    <section id="on-device">
+      <p class="section-num">02</p>
+      <h2>What stays on your device</h2>
+      <p>
+        Kegel &amp; Core doesn't require an account and doesn't have a server of its own. Everything you enter is
+        stored locally on your phone, in a private database only this app can read:
+      </p>
+      <div class="tablewrap">
+        <table>
+          <thead>
+            <tr><th>Data</th><th>What it includes</th></tr>
+          </thead>
+          <tbody>
+            <tr><td>Profile &amp; settings</td><td>Training track, reminder times, discreet mode, screening path</td></tr>
+            <tr><td>Session history</td><td>Dates, durations, and rep counts of completed exercise sessions</td></tr>
+            <tr><td>Screening quiz results</td><td>Your answers and the resulting recommendation, timestamped</td></tr>
+            <tr><td>Diary entries</td><td>Pad counts, leak severity, and any notes you choose to log</td></tr>
+            <tr><td>Knack practice logs</td><td>Your self-rated ease/difficulty and relief/pain notes</td></tr>
+            <tr><td>Program progress</td><td>Which structured program you're enrolled in and your current week</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p>
+        None of this is sent anywhere automatically. It's not used for advertising, analytics, or anything else —
+        it simply sits in local storage so the app can show you your own history.
+      </p>
+    </section>
+
+    <section id="leaves-device">
+      <p class="section-num">03</p>
+      <h2>What ever leaves your device</h2>
+      <p>Exactly two situations involve your data going anywhere else, and both require you to take a direct action:</p>
+      <h3>You export your data</h3>
+      <p>
+        Settings includes an "Export all data" option that generates a JSON file of everything listed above, so you
+        can back it up or share it with a physiotherapist. That file goes wherever <em>you</em> choose to send it —
+        we have no visibility into it once it leaves the app.
+      </p>
+      <h3>You subscribe to Pro</h3>
+      <p>
+        Subscription payments are handled entirely by the Apple App Store or Google Play Store, using the payment
+        method you already have on file with them. We never receive or see your card number. RevenueCat, our
+        subscription management provider, receives a purchase receipt and your subscription status so the app
+        knows whether to unlock Pro features — see <a href="#third-parties">Third parties</a> below for exactly
+        what that involves.
+      </p>
+    </section>
+
+    <section id="third-parties">
+      <p class="section-num">04</p>
+      <h2>Third parties involved</h2>
+      <p>Two outside services are involved, both strictly limited to their specific job:</p>
+      <ul class="plain">
+        <li>
+          <strong>Apple / Google (app stores):</strong> process your subscription payment and tell RevenueCat
+          whether it succeeded. They handle this under their own privacy policies.
+        </li>
+        <li>
+          <strong>RevenueCat:</strong> receives a device identifier and your purchase/subscription status, so the
+          app can check "is this device's Pro subscription active?" It never receives your screening answers,
+          diary entries, session history, or any other health information — that data physically never leaves
+          local storage on your phone, so there's nothing for RevenueCat (or anyone else) to receive.
+        </li>
+      </ul>
+    </section>
+
+    <section id="notifications">
+      <p class="section-num">05</p>
+      <h2>Reminders &amp; notifications</h2>
+      <p>
+        Session reminders are scheduled directly on your device by the operating system. There's no push
+        notification server involved, and no external service is told when your reminders fire. If Discreet Mode
+        is on, notification text is generic ("Time for your wellness session") rather than naming the app's
+        purpose — this is a wording choice made entirely on-device.
+      </p>
+    </section>
+
+    <section id="your-control">
+      <p class="section-num">06</p>
+      <h2>Your control over your data</h2>
+      <p>Everything is one tap away in Settings:</p>
+      <ul class="plain">
+        <li><strong>Export all data</strong> — a complete JSON copy of everything stored, any time.</li>
+        <li><strong>Delete all data</strong> — permanently wipes the local database and every setting. This can't be undone, and there's no "undelete" since nothing is backed up on our end to restore from.</li>
+      </ul>
+    </section>
+
+    <section id="children">
+      <p class="section-num">07</p>
+      <h2>Children's privacy</h2>
+      <p>
+        Kegel &amp; Core is intended for adults and isn't directed at children. We don't knowingly collect
+        information from anyone under 16, and since the app requires no account or sign-up, we have no practical
+        way to identify a user's age at all.
+      </p>
+    </section>
+
+    <section id="changes">
+      <p class="section-num">08</p>
+      <h2>Changes to this policy</h2>
+      <p>
+        If this policy changes, we'll update the effective date at the top of this page. Since the app doesn't
+        collect an email or account, we can't notify you directly — checking back here occasionally is the only
+        way to stay current, though meaningful changes are rare given how little this app actually does with data
+        in the first place.
+      </p>
+    </section>
+
+    <section id="contact">
+      <p class="section-num">09</p>
+      <h2>Contact</h2>
+      <p>
+        Questions about this policy or your data can be sent to
+        <a href="mailto:panosles44@gmail.com">panosles44@gmail.com</a>.
+      </p>
+    </section>
+  </main>
+
+  <footer class="page-end">
+    Kegel &amp; Core — pelvic floor training, built to keep your data where it belongs: on your phone.
+  </footer>
+
+</div>
